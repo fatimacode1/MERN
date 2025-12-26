@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <style>
+        table {
+            border-collapse: collapse;
+            margin: 30px auto;
+            width: 500px;
+            text-align: center;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+        }
+        th {
+            font-weight: bold;
+        }
+    </style> -->
+</head>
+<body>
+<!-- 1st Q. -->
+<table>
+    <!-- Title Row -->
+    <tr>
+        <th colspan="4">Student Information</th>
+    </tr>
+
+    <!-- Header Row -->
+    <tr>
+        <th rowspan="6">Info</th>
+        <th rowspan="2">Name</th>
+        <th colspan="2">Address</th>
+    </tr>
+
+    <!-- Sub Header -->
+    <tr>
+        <th>City</th>
+        <th>House</th>
+    </tr>
+
+    <!-- Data Rows -->
+    <tr>
+        <td>A</td>
+        <td>Delhi</td>
+        <td>1</td>
+    </tr>
+
+    <tr>
+        <td>B</td>
+        <td>Mumbai</td>
+        <td>2</td>
+    </tr>
+
+    <tr>
+        <td>C</td>
+        <td>Kolkata</td>
+        <td>3</td>
+    </tr>
+
+    <tr>
+        <td>D</td>
+        <td>Pune</td>
+        <td>4</td>
+    </tr>
+</table>
+
+<!-- 2nd Q. -->
+<form>
+
+    <!-- Name -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <br><br> 
+
+    <!-- Sex -->
+    <label>Sex:</label>
+    <input type="radio" id="male" name="sex" value="Male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="sex" value="Female">
+    <label for="female">Female</label>
+    <br><br>
+
+    <!-- Country -->
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+        <option>Select an option</option>
+        <option>India</option>
+        <option>Nepal</option>
+        <option>USA</option>
+        <option>Canada</option>
+    </select>
+    <br><br>
+
+    <!-- Message -->
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    <br><br>
+
+    <!-- Subscribe -->
+    <input type="checkbox" id="subscribe" name="subscribe">
+    <label for="subscribe">Subscribe?</label>
+    <br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+
+</form>
+
+<!-- 3rd Q. -->
+<h2>Feedback Form</h2>
+
+<form>
+
+    <!-- Name -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Write your name">
+    <br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Write your email">
+    <br><br>
+
+    <!-- Message -->
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    <br><br>
+
+    <!-- Rating -->
+    <label>Rate us out of 5:</label><br>
+    <input type="radio" name="rating" value="1"> 1<br>
+    <input type="radio" name="rating" value="2"> 2<br>
+    <input type="radio" name="rating" value="3"> 3<br>
+    <input type="radio" name="rating" value="4"> 4<br>
+    <input type="radio" name="rating" value="5"> 5
+    <br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Send your message!">
+
+</form>
+
+</body>
+</html>

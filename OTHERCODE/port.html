@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <style>
+    /* ===== GOOGLE FONT ===== */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: #0d0d0d;
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* ===== GLOBAL CONTAINER ===== */
+    section, header, footer {
+      width: 85%;
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    /* ===== HEADING STYLE ===== */
+    h1, h2 {
+      background: linear-gradient(90deg, #a855f7, #ec4899, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      border-left: 5px solid #a855f7;
+      padding-left: 10px;
+    }
+
+    /* ===== IMAGE ===== */
+    header img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 50%;
+      border: 4px solid #a855f7;
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      box-shadow: 0 0 15px #a855f7;
+    }
+
+    /* ===== CARD STYLE (Projects, Experience etc.) ===== */
+    .card {
+      background: #111;
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px 0;
+      border: 1px solid #312e81;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 0px 20px #3b82f6;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #ec4899;
+    }
+
+    /* ===== CONTACT LINKS ===== */
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.8;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #312e81;
+      margin: 40px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== INTRO ===== -->
+  <header>
+    <h1>Your Name</h1>
+    <img src="your-photo.jpg" alt="Your Photo">
+    <p style="text-align:center; opacity:0.8;">
+      Short introduction about yourself here.
+    </p>
+  </header>
+
+  <hr>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech / Degree</strong> – College Name (Year)</li>
+      <li><strong>12th Standard</strong> – School Name (Year)</li>
+      <li><strong>10th Standard</strong> – School Name (Year)</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React, Node.js</li>
+      <li>Python / Java</li>
+      <li>Teamwork</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Project 1</h3>
+      <p>Description of the project.</p>
+      <a href="#">View Project →</a>
+    </div>
+
+    <div class="card">
+      <h3>Project 2</h3>
+      <p>Description of the project.</p>
+      <a href="#">View Project →</a>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <h3>Job Title / Internship</h3>
+      <p><strong>Company Name</strong> (Year–Year)</p>
+      <ul>
+        <li>Your role details</li>
+        <li>Technologies used</li>
+        <li>Achievements or contributions</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+      <li>Certificate 1 – Platform</li>
+      <li>Certificate 2 – Platform</li>
+      <li>Workshop / Bootcamp</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ===== HOBBIES ===== -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <ul>
+      <li>Reading</li>
+      <li>Gaming</li>
+      <li>Photography</li>
+      <li>Music</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yourmail@gmail.com">yourmail@gmail.com</a></p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>Location: Your City</p>
+
+    <h3>Social Links</h3>
+    <ul>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">GitHub</a></li>
+      <li><a href="#">Portfolio Website</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 Your Name • All Rights Reserved
+  </footer>
+
+</body>
+</html>

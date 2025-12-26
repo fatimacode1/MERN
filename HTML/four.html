@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 1st Q. -->
+    <h1>1. Table</h1>
+    <table border="1" cellspacing="0" cellpadding="8">
+      <tr>
+        <th colspan="4">Student Information</th>
+      </tr>
+
+      <tr>
+        <th rowspan="6">Info</th>
+        <th rowspan="2">Name</th>
+        <th colspan="2">Address</th>
+      </tr>
+
+      <tr>
+        <th>City</th>
+        <th>House</th>
+      </tr>
+
+      <tr>
+        <td>A</td>
+        <td>Delhi</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>B</td>
+        <td>Mumbai</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>C</td>
+        <td>Kolkata</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>D</td>
+        <td>Pune</td>
+        <td>4</td>
+      </tr>
+    </table>
+    <hr />
+    <!-- 2nd Q. -->
+    <h1>2. Normal Form</h1>
+    <form action="">
+      <label for="name1">Name:</label>
+      <input type="text" id="name1" name="name" />
+      <br /><br />
+
+      <!-- The for attribute of <label> must match the id of an <input> -->
+      <label>Sex:</label>
+      <input type="radio" id="male" name="sex" value="Male" />
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="sex" value="Female" />
+      <label for="female">Female</label>
+      <br /><br />
+
+      <label for="country">Country:</label>
+      <select name="country" id="country">
+        <option value="">Select an option</option>
+        <option value="India">India</option>
+        <option value="China">China</option>
+        <option value="USA">USA</option>
+        <option value="UAE">UAE</option>
+        <option value="KSA">KSA</option>
+      </select>
+      <br /><br />
+
+      <label for="message1">Message</label>
+      <textarea name="message" id="message1" rows="5" cols="40"></textarea>
+      <br /><br />
+      <input type="checkbox" id="subscribe" name="subscribe" />
+      <label for="subscribe">Subscribe</label>
+      <br /><br />
+      <input type="submit" />
+    </form>
+<hr>
+    <!-- 3rd Q. -->
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Feedback Form</legend>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" />
+      <br /><br />
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" />
+      <br /><br />
+      <label for="message">Message</label>
+      <textarea name="message" id="message" rows="5" cols="40"></textarea>
+      <br /><br />
+      <label>Rate us out of 5</label>
+      <br />
+      <label><input type="radio" name="rating" value="1" /> 1</label>
+      <br />
+      <label> <input type="radio" name="rating" value="2" /> 2 </label>
+      <br />
+      <label> <input type="radio" name="rating" value="3" /> 3 </label>
+      <br />
+      <label> <input type="radio" name="rating" value="4" /> 4 </label>
+      <br />
+      <label> <input type="radio" name="rating" value="5" /> 5 </label>
+
+      <br /><br />
+      <input type="submit" value="Send your message!" />
+         </fieldset>
+    </form>
+  
+    <!-- TINV (TYPE ID NAME VALUE) -->
+  </body>
+</html>
